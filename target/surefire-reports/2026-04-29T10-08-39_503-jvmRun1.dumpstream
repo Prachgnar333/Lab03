@@ -1,0 +1,156 @@
+# Created at 2026-04-29T10:09:16.950
+TestSet has not finished before stream error has appeared >> initializing exit by non-null configuration: DEFAULT
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readFully(DataInputStream.java:215)
+	at java.base/java.io.DataInputStream.readInt(DataInputStream.java:390)
+	at org.apache.maven.surefire.booter.MasterProcessCommand.decode(MasterProcessCommand.java:115)
+	at org.apache.maven.surefire.booter.CommandReader$CommandRunnable.run(CommandReader.java:391)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+
+# Created at 2026-04-29T10:09:17.540
+Unexpected IOException with stream: WebDriver closed for test: testAddSingleProductToCart
+
+
+# Created at 2026-04-29T10:09:18.406
+Unexpected IOException with stream: Apr 29, 2026 10:09:18 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+
+
+# Created at 2026-04-29T10:09:18.407
+Unexpected IOException with stream: Apr 29, 2026 10:09:18 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2026-04-29T10:09:18.422
+Unexpected IOException with stream: WebDriver initialized for test
+
+
+# Created at 2026-04-29T10:09:18.422
+Unexpected IOException: 5,1,com.example.tests.ProductTest,testCartTotalCalculation(com.example.tests.ProductTest),com.example.tests.ProductTest,null,null
+
+
+# Created at 2026-04-29T10:09:36.241
+Unexpected IOException with stream: Screenshot saved: screenshots/CartTotalError_2026-04-29_10-09-36-239.png
+
+
+# Created at 2026-04-29T10:09:36.244
+Unexpected IOException: 8,1,com.example.tests.ProductTest,testCartTotalCalculation(com.example.tests.ProductTest),null,Test failed: Expected condition failed: waiting for visibility of element located by By.id: cart-total (tried for 10 second(s) with 500 milliseconds interval)\000ABuild info: version: '4.15.0'\002C revision: '1d14b5521b'\000ASystem info: os.name: 'Windows 10'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '25.0.1'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 147.0.7727.102\002C chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd...\002C userDataDir: C:\005CUsers\005CDell\005CAppData\005CLocal...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:61817}\002C goog:processID: 14080\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:61817/devtoo...\002C se:cdpVersion: 147.0.7727.102\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 1cd442ce5cb5121c02435d387ab07459,null,Test failed: Expected condition failed: waiting for visibility of element located by By.id: cart-total (tried for 10 second(s) with 500 milliseconds interval)\000ABuild info: version: '4.15.0'\002C revision: '1d14b5521b'\000ASystem info: os.name: 'Windows 10'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '25.0.1'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 147.0.7727.102\002C chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd...\002C userDataDir: C:\005CUsers\005CDell\005CAppData\005CLocal...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:61817}\002C goog:processID: 14080\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:61817/devtoo...\002C se:cdpVersion: 147.0.7727.102\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 1cd442ce5cb5121c02435d387ab07459,ProductTest.testCartTotalCalculation:260 Test failed: Expected condition failed: waiting for visibility of element located by By.id: cart-total (tried for 10 second(s) with 500 milliseconds interval)\000ABuild info: version: '4.15.0'\002C revision: '1d14b5521b'\000ASystem info: os.name: 'Windows 10'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '25.0.1'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 147.0.7727.102\002C chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd...\002C userDataDir: C:\005CUsers\005CDell\005CAppData\005CLocal...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:61817}\002C goog:processID: 14080\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:61817/devtoo...\002C se:cdpVersion: 147.0.7727.102\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 1cd442ce5cb5121c02435d387ab07459,java.lang.AssertionError: \000ATest failed: Expected condition failed: waiting for visibility of element located by By.id: cart-total (tried for 10 second(s) with 500 milliseconds interval)\000ABuild info: version: '4.15.0'\002C revision: '1d14b5521b'\000ASystem info: os.name: 'Windows 10'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '25.0.1'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 147.0.7727.102\002C chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd...\002C userDataDir: C:\005CUsers\005CDell\005CAppData\005CLocal...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:61817}\002C goog:processID: 14080\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:61817/devtoo...\002C se:cdpVersion: 147.0.7727.102\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 1cd442ce5cb5121c02435d387ab07459\000A\0009at com.example.tests.ProductTest.testCartTotalCalculation(ProductTest.java:260)\000A
+
+
+# Created at 2026-04-29T10:09:36.311
+Unexpected IOException with stream: Screenshot saved: screenshots/testCartTotalCalculation_2026-04-29_10-09-36-310.png
+
+
+# Created at 2026-04-29T10:09:36.470
+Unexpected IOException with stream: WebDriver closed for test: testCartTotalCalculation
+
+
+# Created at 2026-04-29T10:09:37.291
+Unexpected IOException with stream: Apr 29, 2026 10:09:37 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+
+
+# Created at 2026-04-29T10:09:37.293
+Unexpected IOException with stream: Apr 29, 2026 10:09:37 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2026-04-29T10:09:37.306
+Unexpected IOException with stream: WebDriver initialized for test
+
+
+# Created at 2026-04-29T10:09:37.307
+Unexpected IOException: 5,1,com.example.tests.ProductTest,testRemoveProductFromCart(com.example.tests.ProductTest),com.example.tests.ProductTest,null,null
+
+
+# Created at 2026-04-29T10:09:48.090
+Unexpected IOException with stream: Screenshot saved: screenshots/ProductRemoved_2026-04-29_10-09-48-089.png
+
+
+# Created at 2026-04-29T10:09:48.092
+Unexpected IOException: 6,1,com.example.tests.ProductTest,testRemoveProductFromCart(com.example.tests.ProductTest),null,null,null
+
+
+# Created at 2026-04-29T10:09:48.407
+Unexpected IOException with stream: WebDriver closed for test: testRemoveProductFromCart
+
+
+# Created at 2026-04-29T10:09:49.273
+Unexpected IOException with stream: Apr 29, 2026 10:09:49 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+
+
+# Created at 2026-04-29T10:09:49.273
+Unexpected IOException with stream: Apr 29, 2026 10:09:49 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2026-04-29T10:09:49.288
+Unexpected IOException with stream: WebDriver initialized for test
+
+
+# Created at 2026-04-29T10:09:49.289
+Unexpected IOException: 5,1,com.example.tests.ProductTest,testUpdateProductQuantity(com.example.tests.ProductTest),com.example.tests.ProductTest,null,null
+
+
+# Created at 2026-04-29T10:09:56.695
+Unexpected IOException: 8,1,com.example.tests.ProductTest,testUpdateProductQuantity(com.example.tests.ProductTest),null,Cart page should be loaded expected [true] but found [false],null,Cart page should be loaded expected [true] but found [false],ProductTest.testUpdateProductQuantity:149 Cart page should be loaded expected [true] but found [false],java.lang.AssertionError: Cart page should be loaded expected [true] but found [false]\000A\0009at com.example.tests.ProductTest.testUpdateProductQuantity(ProductTest.java:149)\000A
+
+
+# Created at 2026-04-29T10:09:56.923
+Unexpected IOException with stream: Screenshot saved: screenshots/testUpdateProductQuantity_2026-04-29_10-09-56-922.png
+
+
+# Created at 2026-04-29T10:09:57.118
+Unexpected IOException with stream: WebDriver closed for test: testUpdateProductQuantity
+
+
+# Created at 2026-04-29T10:09:57.848
+Unexpected IOException with stream: Apr 29, 2026 10:09:57 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+
+
+# Created at 2026-04-29T10:09:57.849
+Unexpected IOException with stream: Apr 29, 2026 10:09:57 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2026-04-29T10:09:57.864
+Unexpected IOException with stream: WebDriver initialized for test
+
+
+# Created at 2026-04-29T10:09:57.865
+Unexpected IOException: 5,1,com.example.tests.ProductTest,testUpdateProductQuantity(com.example.tests.ProductTest),com.example.tests.ProductTest,null,null
+
+
+# Created at 2026-04-29T10:10:04.149
+Unexpected IOException: 8,1,com.example.tests.ProductTest,testUpdateProductQuantity(com.example.tests.ProductTest),null,Cart page should be loaded expected [true] but found [false],null,Cart page should be loaded expected [true] but found [false],ProductTest.testUpdateProductQuantity:149 Cart page should be loaded expected [true] but found [false],java.lang.AssertionError: Cart page should be loaded expected [true] but found [false]\000A\0009at com.example.tests.ProductTest.testUpdateProductQuantity(ProductTest.java:149)\000A
+
+
+# Created at 2026-04-29T10:10:04.289
+Unexpected IOException with stream: Screenshot saved: screenshots/testUpdateProductQuantity_2026-04-29_10-10-04-286.png
+
+
+# Created at 2026-04-29T10:10:04.445
+Unexpected IOException with stream: WebDriver closed for test: testUpdateProductQuantity
+
+
+# Created at 2026-04-29T10:10:05.377
+Unexpected IOException with stream: Apr 29, 2026 10:10:05 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+
+
+# Created at 2026-04-29T10:10:05.379
+Unexpected IOException with stream: Apr 29, 2026 10:10:05 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.102. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2026-04-29T10:10:05.401
+Unexpected IOException with stream: WebDriver initialized for test
+
+
+# Created at 2026-04-29T10:10:05.403
+Unexpected IOException: 5,1,com.example.tests.ProductTest,testUpdateProductQuantity(com.example.tests.ProductTest),com.example.tests.ProductTest,null,null
+
+

@@ -1,0 +1,8 @@
+com\example\pages\BasePage.class
+com\example\utils\ScreenshotUtility.class
+com\example\pages\LoginPage.class
+com\example\pages\ProductPage.class
+com\example\App.class
+com\example\utils\ExtentReportManager.class
+com\example\utils\DriverManager.class
+com\example\pages\CartPage.class

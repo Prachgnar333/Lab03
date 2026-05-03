@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-current.dtd">
+<suite name="E-Commerce Automation Test Suite" parallel="false">
+
+    <test name="Login Tests" preserve-order="true">
+        <classes>
+            <class name="com.example.tests.LoginTest">
+                <methods>
+                    <include name="testLoginWithValidCredentials"/>
+                    <include name="testLoginWithInvalidCredentials"/>
+                    <include name="testLoginWithRememberMe"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Product Tests" preserve-order="true">
+        <classes>
+            <class name="com.example.tests.ProductTest">
+                <methods>
+                    <include name="testAddSingleProductToCart"/>
+                    <include name="testAddMultipleProductsToCart"/>
+                    <include name="testUpdateProductQuantity"/>
+                    <include name="testRemoveProductFromCart"/>
+                    <include name="testCartTotalCalculation"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

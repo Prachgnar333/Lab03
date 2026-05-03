@@ -1,0 +1,42 @@
+-------------------------------------------------------------------------------
+Test set: com.example.tests.ProductTest
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 8, Errors: 0, Skipped: 0, Time elapsed: 101.156 s <<< FAILURE! - in com.example.tests.ProductTest
+testAddSingleProductToCart(com.example.tests.ProductTest)  Time elapsed: 3.22 s  <<< FAILURE!
+java.lang.AssertionError: Product page should be loaded expected [true] but found [false]
+	at com.example.tests.ProductTest.testAddSingleProductToCart(ProductTest.java:61)
+
+testAddSingleProductToCart(com.example.tests.ProductTest)  Time elapsed: 3.941 s  <<< FAILURE!
+java.lang.AssertionError: Product page should be loaded expected [true] but found [false]
+	at com.example.tests.ProductTest.testAddSingleProductToCart(ProductTest.java:61)
+
+testAddSingleProductToCart(com.example.tests.ProductTest)  Time elapsed: 3.28 s  <<< FAILURE!
+java.lang.AssertionError: Product page should be loaded expected [true] but found [false]
+	at com.example.tests.ProductTest.testAddSingleProductToCart(ProductTest.java:61)
+
+testCartTotalCalculation(com.example.tests.ProductTest)  Time elapsed: 18.543 s  <<< FAILURE!
+java.lang.AssertionError: 
+Test failed: Expected condition failed: waiting for visibility of element located by By.id: cart-total (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\Dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62343}, goog:processID: 15944, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62343/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e7d9ad1e9db962abc75a0cede56978a9
+	at com.example.tests.ProductTest.testCartTotalCalculation(ProductTest.java:260)
+
+testUpdateProductQuantity(com.example.tests.ProductTest)  Time elapsed: 7.713 s  <<< FAILURE!
+java.lang.AssertionError: Cart page should be loaded expected [true] but found [false]
+	at com.example.tests.ProductTest.testUpdateProductQuantity(ProductTest.java:149)
+
+testUpdateProductQuantity(com.example.tests.ProductTest)  Time elapsed: 6.411 s  <<< FAILURE!
+java.lang.AssertionError: Cart page should be loaded expected [true] but found [false]
+	at com.example.tests.ProductTest.testUpdateProductQuantity(ProductTest.java:149)
+
+testUpdateProductQuantity(com.example.tests.ProductTest)  Time elapsed: 7.212 s  <<< FAILURE!
+java.lang.AssertionError: Cart page should be loaded expected [true] but found [false]
+	at com.example.tests.ProductTest.testUpdateProductQuantity(ProductTest.java:149)
+
+testUpdateProductQuantity(com.example.tests.ProductTest)  Time elapsed: 5.801 s  <<< FAILURE!
+java.lang.AssertionError: Cart page should be loaded expected [true] but found [false]
+	at com.example.tests.ProductTest.testUpdateProductQuantity(ProductTest.java:149)
+
